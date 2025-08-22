@@ -1,0 +1,8 @@
+pandas==2.0.3
+numpy==1.25.2
+statsmodels==0.14.2
+yfinance==0.2.36
+pmdarima==2.0.4
+matplotlib==3.7.1
+tqdm==4.66.1
+scikit-learn==1.2.2
